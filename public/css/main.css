@@ -1,0 +1,149 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 800px;
+  margin: 10px auto;
+  background: #fff;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 10px 30px;
+  border-radius: 12px;
+}
+
+.form-group-row {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 10px;
+  margin-bottom: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.form-group-row:last-child {
+  margin-bottom: 0;
+}
+
+.form-group-column {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.form-group-flexZero {
+  flex: 0;
+}
+
+.form-group-column label {
+  font-size: 0.875rem;
+  padding: 5px 2px;
+  font-weight: 600;
+}
+
+.form-group-column input,
+.form-group-column select {
+  padding: 0.75rem;
+  font-size: 1.25rem;
+}
+
+.form-group-column select,
+.form-group-column select option {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: white;
+  cursor: pointer;
+}
+
+.form-group-column input::placeholder {
+  color: #94a3b8;
+  text-transform: none;
+  opacity: 1;
+}
+
+#nome {
+  width: 100%;
+  min-width: 375px;
+  text-transform: uppercase;
+}
+
+#tipo {
+  width: fit-content;
+}
+
+#numero {
+  width: 100px;
+}
+
+#bairro {
+  width: 240px;
+}
+
+#cidade {
+  max-width: 280px;
+}
+
+#latitude,
+#longitude {
+  width: 250px;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.form-actions button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  background: #007bff;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: 700;
+}
+
+.form-actions button:hover {
+  background: #0056b3;
+}
+
+.btns {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  width: 100%;
+  bottom: 5px;
+  gap: 30px;
+}
+
+.btns button {
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-editar {
+  background-color: #28a745;
+}
+
+.btn-editar:hover {
+  background-color: #218838;
+}
+
+.btn-deletar {
+  background-color: #f28b82;
+}
+
+.btn-deletar:hover {
+  background-color: #e06666;
+}

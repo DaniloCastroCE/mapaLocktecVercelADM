@@ -1,0 +1,13 @@
+footer {
+  background-color: black;
+  min-height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+footer p {
+  text-align: center;
+  padding: 0 2px;
+  color: white;
+}

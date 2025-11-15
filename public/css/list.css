@@ -1,0 +1,68 @@
+.container-list {
+  margin: 0 auto;
+  max-width: 2000px;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.menu ul {
+  max-width: 2000px !important;
+}
+
+.card {
+  position: relative;
+  margin: 5px;
+  padding: 20px 20px 50px;
+  width: 400px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.ender {
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.infor-resto {
+  margin-left: 5px;
+}
+
+.info p {
+  margin-bottom: 8px;
+}
+
+.info p:last-child {
+  margin-bottom: 0;
+}
+
+.card-red {
+  background: #ffcccc !important;
+}
+
+.card-green {
+  background: #f2fff4 !important;
+}
+
+.modal {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.8);
+  visibility: 0;
+  opacity: 0;
+  transition: opacity 1s ease-in-out;
+}
+
+.modal-content {
+  width: fit-content;
+  height: fit-content;
+}

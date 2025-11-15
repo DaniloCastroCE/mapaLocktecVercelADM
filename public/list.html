@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="DaniloCastroCE" />
+    <title>Lista de Condomínios</title>
+    <link rel="stylesheet" href="./css/reset.css" />
+    <link rel="stylesheet" href="./css/structure.css" />
+    <link rel="stylesheet" href="./css/header.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/footer.css" />
+    <link rel="stylesheet" href="./css/loading.css" />
+    <link rel="stylesheet" href="./css/list.css" />
+    <link rel="stylesheet" href="./css/main.css" />
+    <link rel="stylesheet" href="./css/usuario.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo"></div>
+      <nav class="menu">
+        <ul>
+          <li><a href="/cadastrar">CADASTRAR</a></li>
+          <li><a href="/list">LISTA</a></li>
+        </ul>
+      </nav>
+      <div class="user">
+        <div class="infor-user">
+          <p id="nomeUser"></p>
+          <p id="emailUser"></p>
+        </div>
+        <div class="box-sair" onclick="location.href='/logout'">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="24px"
+            viewBox="0 -960 960 960"
+            width="24px"
+            fill="#000000"
+          >
+            <path
+              d="M200-120q-33 0-56.5-23.5T120-200v-160h80v160h560v-560H200v160h-80v-160q0-33 23.5-56.5T200-840h560q33 0 56.5 23.5T840-760v560q0 33-23.5 56.5T760-120H200Zm220-160-56-58 102-102H120v-80h346L364-622l56-58 200 200-200 200Z"
+            />
+          </svg>
+          <p>Logout</p>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="loading loading-none">
+        <div class="loading-box-content">
+          <img src="./img/loading.gif" alt="loading" />
+          <p>Aguarde . . .</p>
+        </div>
+      </section>
+      <section class="container-list"></section>
+      <section>
+        <div class="modal display-none">
+          <div class="modal-content">
+            <form class="form" action="">
+              <div class="form-group-row">
+                <div class="form-group-column">
+                  <label for="nome">Nome do Condomínio</label>
+                  <input
+                    type="text"
+                    id="nome"
+                    name="nome"
+                    placeholder="Digite o nome o condomínio . . ."
+                    required
+                  />
+                </div>
+                <div class="form-group-column form-group-flexZero">
+                  <label for="tipo">Produto</label>
+                  <select name="tipo" id="tipo" id="tipo">
+                    <option value="não definido" selected>Sem Definição</option>
+                    <option value="portaria">Portaria Remota</option>
+                    <option value="alarme">Alarme</option>
+                    <option value="autonoma">Autônoma</option>
+                    <option value="hibrida">Hibrido</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group-row">
+                <div class="form-group-column">
+                  <label for="logradouro">Logradouro</label>
+                  <input
+                    type="text"
+                    id="logradouro"
+                    name="rua"
+                    placeholder="Digite o logradouro ..."
+                    required
+                  />
+                </div>
+                <div class="form-group-column form-group-flexZero">
+                  <label for="numero">Número</label>
+                  <input
+                    type="text"
+                    id="numero"
+                    name="num"
+                    placeholder="Digite o numero ..."
+                  />
+                </div>
+                <div class="form-group-column form-group-flexZero">
+                  <label for="bairro">Bairro</label>
+                  <input
+                    type="text"
+                    id="bairro"
+                    name="bairro"
+                    placeholder="Digite o bairro ..."
+                    required
+                  />
+                </div>
+              </div>
+              <div class="form-group-row">
+                <div class="form-group-column form-group-flexZero">
+                  <label for="cidade">Cidade</label>
+                  <input
+                    type="text"
+                    id="cidade"
+                    name="cidade"
+                    placeholder="Digite o cidade ..."
+                    required
+                  />
+                </div>
+                <div class="form-group-column form-group-flexZero">
+                  <label for="sigla">Sigla</label>
+                  <select name="sigla" id="sigla">
+                    <option value="">-</option>
+                    <option value="CE">CE</option>
+                    <option value="PE">PE</option>
+                    <option value="SP">SP</option>
+                    <option value="RJ">RJ</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-group-row">
+                <div class="form-group-column form-group-flexZero">
+                  <label for="latitude">Latitude</label>
+                  <input
+                    type="text"
+                    id="latitude"
+                    name="lat"
+                    placeholder="Digite a latitude ..."
+                    required
+                  />
+                </div>
+                <div class="form-group-column form-group-flexZero">
+                  <label for="longitude">Longitude</label>
+                  <input
+                    type="text"
+                    id="longitude"
+                    name="lon"
+                    placeholder="Digite a longitude ..."
+                    required
+                  />
+                </div>
+              </div>
+
+              <div class="form-group-row">
+                <div class="form-group-column form-group-flexZero">
+                  <label for="ativo">Status</label>
+                  <select name="ativo" id="ativo">
+                    <option value="true">Ativo</option>
+                    <option value="false">Desativado</option>
+                  </select>
+                </div>
+                <div class="form-group-column form-group-flexZero">
+                  <label for="dvr">DVR</label>
+                  <select name="dvr" id="dvr">
+                    <option value="não definido" selected>Sem Definição</option>
+                    <option value="simplus">Simplus</option>
+                    <option value="hikvision">Hikvison</option>
+                  </select>
+                </div>
+                <div class="form-group-column form-group-flexZero">
+                  <label for="locktec">Locktec Responsável</label>
+                  <select name="locktec" id="locktec">
+                    <option value="">-</option>
+                    <option value="SEDE">SEDE</option>
+                    <option value="FORTALEZA">FORTALEZA</option>
+                    <option value="RECIFE">RECIFE</option>
+                    <option value="SÃO PAULO">SÃO PAULO</option>
+                    <option value="RIO DE JANEITO">RIO DE JANEIRO</option>
+                  </select>
+                </div>
+              </div>
+              <div class="form-actions">
+                <button type="submit">Salvar</button>
+                <button
+                  id="cancelar"
+                  type="button"
+                  onclick="modalEdit('close')"
+                >
+                  Cancelar
+                </button>
+                <button id="excluir" type="button" onclick="excluirCond()">
+                  Excluir
+                </button>
+              </div>
+              <input type="hidden" id="inputId" value="" />
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <p>Desenvolvido por @DaniloCastroCE (2025)</p>
+    </footer>
+    <script src="./js/DB.js"></script>
+    <script src="./js/loading.js"></script>
+    <script src="./js/list.js"></script>
+    <script src="./js/usuario.js"></script>
+  </body>
+</html>

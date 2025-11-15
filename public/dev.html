@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>dev</title>
+    <link rel="stylesheet" href="./css/loading.css" />
+  </head>
+  <body>
+    <div class="loading loading-none">
+      <div class="loading-box-content">
+        <img src="./img/loading.gif" alt="loading" />
+        <p>Aguarde . . .</p>
+      </div>
+    </div>
+    <script src="./js/loading.js"></script>
+    <script type="text/javascript">
+      const loading = new Loading();
+
+      const addAllCondominios = async () => {
+        try {
+          const result = await fetch("/");
+        } catch (error) {
+          console.error("Erro:", error.message);
+        }
+      };
+    </script>
+  </body>
+</html>

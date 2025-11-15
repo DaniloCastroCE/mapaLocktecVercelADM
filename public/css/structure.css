@@ -1,0 +1,15 @@
+header {
+    width: 100%;
+    min-height: 40px;
+}
+
+main {
+    width: 100%;
+    flex: 1;
+}
+
+footer{
+    width: 100%;
+    max-height: 100px;
+    min-height: 20px;
+}
